@@ -1,3 +1,6 @@
+## Tampilan
+![Tampilan Cap Dokumen](tampilan.png)
+
 # Cap Dokumen
 
 Memberi watermark pada dokumen (PDF, JPG, PNG, WEBP) dan menggabungkan beberapa dokumen menjadi satu PDF. Semua diproses di browser pada perangkat Anda.
